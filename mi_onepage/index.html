@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Titanic las Vegas</title>
+  <link rel="icon" href="img/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark bg-transparent" id="topNav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Titanic Exhibición</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#iconos">Iconografía</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contáctenos</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="submenu" role="button" data-bs-toggle="dropdown">Más</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="https://www.titaniclasvegas.com/" target="_blank">Web Oficial</a></li>
+              <li><a class="dropdown-item" href="https://es.wikipedia.org/wiki/Titanic" target="_blank">Wikipedia</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero d-flex align-items-center justify-content-center text-center">
+    <img src="img/portada1.jpg" alt="Portada Titanic" class="hero-img" />
+    <div class="hero-overlay">
+      <h1 class="display-4">Titanic: The Artifact Exhibition</h1>
+      <p class="lead">Explora una de las exhibiciones más impactantes del mundo</p>
+      <a class="btn btn-primary mt-3" href="pdf/HISTORIA.pdf" download>Saber Historia</a>
+    </div>
+  </header>
+
+  <main class="container mt-5">
+
+    <section id="historia" class="py-5">
+      <h2>Historia</h2>
+      <p>
+        Titanic: The Artifact Exhibition en Las Vegas presenta más de 300 artefactos recuperados del naufragio
+        original del RMS Titanic, cuidadosamente preservados y exhibidos para transportar al visitante a la
+        madrugada del 15 de abril de 1912.
+      </p>
+
+      <p>
+        La exhibición recrea espacios emblemáticos como el Gran Escalera, los camarotes de primera y tercera clase
+        y una réplica del iceberg. Cada sección combina historia, emoción y elementos visuales que permiten
+        comprender el impacto y el legado del Titanic desde una perspectiva humana y cultural.
+      </p>
+
+      <p>
+        Esta experiencia invita a reflexionar sobre la grandeza del navío, el lujo de su época, las historias
+        personales de los pasajeros y el trabajo arqueológico necesario para rescatar objetos que hoy forman parte
+        de la memoria histórica mundial.
+      </p>
+    </section>
+
+    <section id="galeria" class="py-5">
+      <h2>Fotografias</h2>
+      <div class="gallery-container">
+        <div class="gallery-main">
+          <img id="mainGalleryImg" src="img/img1.jpg" alt="Galería principal" />
+        </div>
+
+        <div class="gallery-controls mt-3">
+          <button id="prevBtn" class="btn btn-outline-secondary">Anterior</button>
+          <button id="nextBtn" class="btn btn-outline-secondary ms-2">Siguiente</button>
+        </div>
+
+        <div class="gallery-thumbs mt-3">
+          <img class="thumb" src="img/img1.jpg" data-index="0" />
+          <img class="thumb" src="img/img2.jpg" data-index="1" />
+          <img class="thumb" src="img/img3.jpg" data-index="2" />
+        </div>
+      </div>
+    </section>
+
+    <section id="iconos" class="py-5">
+      <h2>Iconografía</h2>
+      <p> Elementos reales del RMS Titanic.</p>
+
+      <div class="row g-3">
+        <div class="col-6 col-md-3"><img src="img/img4.png" class="img-fluid icono" alt="Icono 4"></div>
+        <div class="col-6 col-md-3"><img src="img/img5.png" class="img-fluid icono" alt="Icono 5"></div>
+        <div class="col-6 col-md-3"><img src="img/img6.png" class="img-fluid icono" alt="Icono 6"></div>
+        <div class="col-6 col-md-3"><img src="img/img7.png" class="img-fluid icono" alt="Icono 7"></div>
+      </div>
+    </section>
+
+    <section id="contacto" class="py-5">
+      <h2>Contáctenos</h2>
+      <p>
+        Para más información sobre la exhibición, horarios, boletos y eventos especiales, puede contactarnos a
+        través de nuestras redes oficiales.
+      </p>
+
+      <p>Dirección: Luxor Hotel & Casino, Las Vegas, Nevada.</p>
+
+      <p>Síguenos en:</p>
+      <a href="https://www.facebook.com/" target="_blank" class="me-3">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+    </section>
+  </main>
+
+  <div id="mapSection" class="map-section">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3225.28908527098!2d-115.1760672!3d36.09551!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c5ce3e4b6027%3A0xf8b3f0407ab03fff!2sTitanic%3A%20The%20Artifact%20Exhibition!5e0!3m2!1ses-419!2scr!4v1700000000000!5m2!1ses-419!2scr"
+      width="100%" height="220" style="border:0;" allowfullscreen loading="lazy">
+    </iframe>
+
+    <p class="map-note">Mapa de Google Maps.</p>
+  </div>
+
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-1">@ 2025 -  Caleb Barantes</p>
+      <a href="#home" id="scrollTopBtn" class="btn btn-sm btn-outline-primary">Subir</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
